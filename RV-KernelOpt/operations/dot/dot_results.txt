@@ -1,0 +1,184 @@
+========================================
+算子: dot
+测试时间: 2026-01-06 17:58:00
+========================================
+
+----------------------------------------
+可执行文件: dot_gcc
+编译器: gcc
+----------------------------------------
+attn_dot_fp32(scalar) average: 6.370975 ms/call (total 318548.77 ms, 50000 calls)
+
+
+----------------------------------------
+可执行文件: dot_gcco2
+编译器: gcco2
+----------------------------------------
+attn_dot_fp32(scalar) average: 0.716701 ms/call (total 35835.04 ms, 50000 calls)
+
+
+----------------------------------------
+可执行文件: dot_gcco3
+编译器: gcco3
+----------------------------------------
+attn_dot_fp32(scalar) average: 0.716123 ms/call (total 35806.15 ms, 50000 calls)
+
+
+----------------------------------------
+可执行文件: dot-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== Attention Dot Product RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  tiny (seq=8, head=64): 0.001150 ms/call
+  small (seq=64, head=128): 0.015717 ms/call
+  medium (seq=256, head=128): 0.059251 ms/call
+  large (seq=1024, head=256): 0.471365 ms/call
+  xlarge (seq=4096, head=256): 1.906067 ms/call
+  Average:    0.490710 ms/call (total 12.27 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  tiny (seq=8, head=64): 0.000733 ms/call
+  small (seq=64, head=128): 0.011142 ms/call
+  medium (seq=256, head=128): 0.043417 ms/call
+  large (seq=1024, head=256): 0.346988 ms/call
+  xlarge (seq=4096, head=256): 1.413436 ms/call
+  Average:    0.363143 ms/call (total 9.08 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  tiny (seq=8, head=64): 0.000608 ms/call
+  small (seq=64, head=128): 0.009425 ms/call
+  medium (seq=256, head=128): 0.035459 ms/call
+  large (seq=1024, head=256): 0.290887 ms/call
+  xlarge (seq=4096, head=256): 1.161607 ms/call
+  Average:    0.299597 ms/call (total 7.49 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  tiny (seq=8, head=64): 0.000575 ms/call
+  small (seq=64, head=128): 0.008917 ms/call
+  medium (seq=256, head=128): 0.038825 ms/call
+  large (seq=1024, head=256): 0.303262 ms/call
+  xlarge (seq=4096, head=256): 1.208608 ms/call
+  Average:    0.312038 ms/call (total 7.80 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: dot_clango2
+编译器: clango2
+----------------------------------------
+attn_dot_fp32(scalar) average: 0.567905 ms/call (total 28395.26 ms, 50000 calls)
+
+
+----------------------------------------
+可执行文件: dot_clango3
+编译器: clango3
+----------------------------------------
+attn_dot_fp32(scalar) average: 0.568499 ms/call (total 28424.94 ms, 50000 calls)
+
+
+----------------------------------------
+可执行文件: dot-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== Attention Dot Product RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  tiny (seq=8, head=64): 0.001125 ms/call
+  small (seq=64, head=128): 0.015392 ms/call
+  medium (seq=256, head=128): 0.056151 ms/call
+  large (seq=1024, head=256): 0.464348 ms/call
+  xlarge (seq=4096, head=256): 1.820391 ms/call
+  Average:    0.471481 ms/call (total 11.79 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  tiny (seq=8, head=64): 0.000733 ms/call
+  small (seq=64, head=128): 0.011242 ms/call
+  medium (seq=256, head=128): 0.040834 ms/call
+  large (seq=1024, head=256): 0.323721 ms/call
+  xlarge (seq=4096, head=256): 1.322601 ms/call
+  Average:    0.339826 ms/call (total 8.50 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  tiny (seq=8, head=64): 0.000592 ms/call
+  small (seq=64, head=128): 0.009217 ms/call
+  medium (seq=256, head=128): 0.034167 ms/call
+  large (seq=1024, head=256): 0.278562 ms/call
+  xlarge (seq=4096, head=256): 1.101690 ms/call
+  Average:    0.284845 ms/call (total 7.12 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  tiny (seq=8, head=64): 0.000575 ms/call
+  small (seq=64, head=128): 0.008650 ms/call
+  medium (seq=256, head=128): 0.031559 ms/call
+  large (seq=1024, head=256): 0.249770 ms/call
+  xlarge (seq=4096, head=256): 1.019588 ms/call
+  Average:    0.262028 ms/call (total 6.55 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: dot-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== Attention Dot Product RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  tiny (seq=8, head=64): 0.007284 ms/call
+  small (seq=64, head=128): 0.112502 ms/call
+  medium (seq=256, head=128): 0.447739 ms/call
+  large (seq=1024, head=256): 3.612189 ms/call
+  xlarge (seq=4096, head=256): 14.419166 ms/call
+  Average:    3.719776 ms/call (total 92.99 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  tiny (seq=8, head=64): 0.004200 ms/call
+  small (seq=64, head=128): 0.066534 ms/call
+  medium (seq=256, head=128): 0.257445 ms/call
+  large (seq=1024, head=256): 2.056719 ms/call
+  xlarge (seq=4096, head=256): 8.269909 ms/call
+  Average:    2.130961 ms/call (total 53.27 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  tiny (seq=8, head=64): 0.002958 ms/call
+  small (seq=64, head=128): 0.044942 ms/call
+  medium (seq=256, head=128): 0.176811 ms/call
+  large (seq=1024, head=256): 1.416702 ms/call
+  xlarge (seq=4096, head=256): 5.678117 ms/call
+  Average:    1.463906 ms/call (total 36.60 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  tiny (seq=8, head=64): 0.002233 ms/call
+  small (seq=64, head=128): 0.033575 ms/call
+  medium (seq=256, head=128): 0.130277 ms/call
+  large (seq=1024, head=256): 1.036364 ms/call
+  xlarge (seq=4096, head=256): 4.181980 ms/call
+  Average:    1.076886 ms/call (total 26.92 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+

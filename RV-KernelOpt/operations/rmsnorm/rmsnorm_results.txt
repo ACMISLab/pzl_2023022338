@@ -1,0 +1,184 @@
+========================================
+算子: rmsnorm
+测试时间: 2026-01-06 18:27:32
+========================================
+
+----------------------------------------
+可执行文件: rmsnormfloat_gcc
+编译器: gcc
+----------------------------------------
+rmsnorm_fp32(scalar) average: 0.355025 ms/call (total 1775.12 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: rmsnormfloat_gcco2
+编译器: gcco2
+----------------------------------------
+rmsnorm_fp32(scalar) average: 0.035050 ms/call (total 175.25 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: rmsnormfloat_gcco3
+编译器: gcco3
+----------------------------------------
+rmsnorm_fp32(scalar) average: 0.034993 ms/call (total 174.97 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: rmsnormfloat-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== RMS Normalization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (2048): 0.006383 ms/call
+  medium (4096): 0.012733 ms/call
+  large (8192): 0.027375 ms/call
+  xlarge (11008): 0.036292 ms/call
+  xxlarge (16384): 0.056101 ms/call
+  Average:    0.027777 ms/call (total 0.69 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (2048): 0.004083 ms/call
+  medium (4096): 0.008859 ms/call
+  large (8192): 0.020509 ms/call
+  xlarge (11008): 0.027950 ms/call
+  xxlarge (16384): 0.048025 ms/call
+  Average:    0.021885 ms/call (total 0.55 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (2048): 0.003125 ms/call
+  medium (4096): 0.007225 ms/call
+  large (8192): 0.017175 ms/call
+  xlarge (11008): 0.024459 ms/call
+  xxlarge (16384): 0.042875 ms/call
+  Average:    0.018972 ms/call (total 0.47 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (2048): 0.002908 ms/call
+  medium (4096): 0.006617 ms/call
+  large (8192): 0.017200 ms/call
+  xlarge (11008): 0.022409 ms/call
+  xxlarge (16384): 0.037659 ms/call
+  Average:    0.017359 ms/call (total 0.43 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: rmsnormfloat_clango2
+编译器: clango2
+----------------------------------------
+rmsnorm_fp32(scalar) average: 0.030151 ms/call (total 150.76 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: rmsnormfloat_clango3
+编译器: clango3
+----------------------------------------
+rmsnorm_fp32(scalar) average: 0.031020 ms/call (total 155.10 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: rmsnormfloat-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== RMS Normalization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (2048): 0.006158 ms/call
+  medium (4096): 0.012250 ms/call
+  large (8192): 0.026942 ms/call
+  xlarge (11008): 0.035000 ms/call
+  xxlarge (16384): 0.055934 ms/call
+  Average:    0.027257 ms/call (total 0.68 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (2048): 0.003867 ms/call
+  medium (4096): 0.008633 ms/call
+  large (8192): 0.019575 ms/call
+  xlarge (11008): 0.027117 ms/call
+  xxlarge (16384): 0.045142 ms/call
+  Average:    0.020867 ms/call (total 0.52 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (2048): 0.003158 ms/call
+  medium (4096): 0.007025 ms/call
+  large (8192): 0.017983 ms/call
+  xlarge (11008): 0.025067 ms/call
+  xxlarge (16384): 0.042417 ms/call
+  Average:    0.019130 ms/call (total 0.48 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (2048): 0.002883 ms/call
+  medium (4096): 0.006617 ms/call
+  large (8192): 0.016742 ms/call
+  xlarge (11008): 0.023534 ms/call
+  xxlarge (16384): 0.035809 ms/call
+  Average:    0.017117 ms/call (total 0.43 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: rmsnormfloat-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== RMS Normalization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (2048): 0.047067 ms/call
+  medium (4096): 0.094026 ms/call
+  large (8192): 0.186627 ms/call
+  xlarge (11008): 0.249961 ms/call
+  xxlarge (16384): 0.371679 ms/call
+  Average:    0.189872 ms/call (total 4.75 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (2048): 0.028234 ms/call
+  medium (4096): 0.058784 ms/call
+  large (8192): 0.115426 ms/call
+  xlarge (11008): 0.155327 ms/call
+  xxlarge (16384): 0.236611 ms/call
+  Average:    0.118876 ms/call (total 2.97 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (2048): 0.018417 ms/call
+  medium (4096): 0.038900 ms/call
+  large (8192): 0.078759 ms/call
+  xlarge (11008): 0.105084 ms/call
+  xxlarge (16384): 0.165252 ms/call
+  Average:    0.081283 ms/call (total 2.03 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (2048): 0.013733 ms/call
+  medium (4096): 0.029792 ms/call
+  large (8192): 0.059134 ms/call
+  xlarge (11008): 0.078276 ms/call
+  xxlarge (16384): 0.119268 ms/call
+  Average:    0.060041 ms/call (total 1.50 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+

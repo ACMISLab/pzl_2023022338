@@ -1,0 +1,485 @@
+========================================
+算子: tanh
+测试时间: 2026-01-06 18:38:33
+========================================
+
+----------------------------------------
+可执行文件: Tanh_gcc
+编译器: gcc
+----------------------------------------
+========== Tanh Activation Function Test ==========
+
+Size: 4096 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.3166 ms
+
+Size: 8192 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.6306 ms
+
+Size: 16384 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 1.2607 ms
+
+Size: 32768 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 2.5255 ms
+
+Size: 65536 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 5.0921 ms
+
+========== Test Completed ==========
+
+Performance Summary:
+Scalar Implementation - Average execution time: 1.9651 ms
+
+
+----------------------------------------
+可执行文件: Tanh_gcco2
+编译器: gcco2
+----------------------------------------
+========== Tanh Activation Function Test ==========
+
+Size: 4096 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0278 ms
+
+Size: 8192 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0565 ms
+
+Size: 16384 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.1119 ms
+
+Size: 32768 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.2183 ms
+
+Size: 65536 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.4590 ms
+
+========== Test Completed ==========
+
+Performance Summary:
+Scalar Implementation - Average execution time: 0.1747 ms
+
+
+----------------------------------------
+可执行文件: Tanh_gcco3
+编译器: gcco3
+----------------------------------------
+========== Tanh Activation Function Test ==========
+
+Size: 4096 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0278 ms
+
+Size: 8192 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0567 ms
+
+Size: 16384 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.1119 ms
+
+Size: 32768 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.2177 ms
+
+Size: 65536 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.4572 ms
+
+========== Test Completed ==========
+
+Performance Summary:
+Scalar Implementation - Average execution time: 0.1743 ms
+
+
+----------------------------------------
+可执行文件: Tanh-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== Tanh Activation Function Test ==========
+
+Size: 4096 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 0.0219 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 0.0190 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.0177 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.0232 ms
+
+Size: 8192 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 0.0453 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 0.0374 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.0356 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.0465 ms
+
+Size: 16384 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 0.0872 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 0.0756 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.0719 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.0933 ms
+
+Size: 32768 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 0.1691 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 0.1484 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.1438 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.2483 ms
+
+Size: 65536 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 0.3544 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 0.3278 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.2872 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.5532 ms
+
+========== Test Completed ==========
+
+Performance Summary:
+RVV (LMUL=1) - Average execution time: 0.1356 ms
+RVV (LMUL=2) - Average execution time: 0.1216 ms
+RVV (LMUL=4) - Average execution time: 0.1112 ms
+RVV (LMUL=8) - Average execution time: 0.1929 ms
+
+
+----------------------------------------
+可执行文件: Tanh_clango2
+编译器: clango2
+----------------------------------------
+========== Tanh Activation Function Test ==========
+
+Size: 4096 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0000 ms
+
+Size: 8192 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0000 ms
+
+Size: 16384 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0000 ms
+
+Size: 32768 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0000 ms
+
+Size: 65536 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0000 ms
+
+========== Test Completed ==========
+
+Performance Summary:
+Scalar Implementation - Average execution time: 0.0000 ms
+
+
+----------------------------------------
+可执行文件: Tanh_clango3
+编译器: clango3
+----------------------------------------
+========== Tanh Activation Function Test ==========
+
+Size: 4096 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0000 ms
+
+Size: 8192 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0000 ms
+
+Size: 16384 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0000 ms
+
+Size: 32768 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0000 ms
+
+Size: 65536 elements
+----------------------------------------
+
+[Scalar Implementation]
+Execution time: 0.0000 ms
+
+========== Test Completed ==========
+
+Performance Summary:
+Scalar Implementation - Average execution time: 0.0000 ms
+
+
+----------------------------------------
+可执行文件: Tanh-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== Tanh Activation Function Test ==========
+
+Size: 4096 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 0.0246 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 0.0183 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.0171 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.0168 ms
+
+Size: 8192 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 0.0487 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 0.0369 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.0341 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.0338 ms
+
+Size: 16384 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 0.0972 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 0.0745 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.0673 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.0683 ms
+
+Size: 32768 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 0.1881 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 0.1434 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.1331 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.1346 ms
+
+Size: 65536 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 0.3935 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 0.3168 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.2729 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.2700 ms
+
+========== Test Completed ==========
+
+Performance Summary:
+RVV (LMUL=1) - Average execution time: 0.1504 ms
+RVV (LMUL=2) - Average execution time: 0.1180 ms
+RVV (LMUL=4) - Average execution time: 0.1049 ms
+RVV (LMUL=8) - Average execution time: 0.1047 ms
+
+
+----------------------------------------
+可执行文件: Tanh-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== Tanh Activation Function Test ==========
+
+Size: 4096 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 0.1869 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 0.1212 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.0844 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.0698 ms
+
+Size: 8192 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 0.3708 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 0.2443 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.1713 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.1411 ms
+
+Size: 16384 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 0.7432 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 0.4871 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.3425 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.2822 ms
+
+Size: 32768 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 1.4828 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 1.0079 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 0.7641 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 0.6318 ms
+
+Size: 65536 elements
+----------------------------------------
+
+[RVV Implementation (LMUL=1)]
+Execution time: 2.9816 ms
+
+[RVV Implementation (LMUL=2)]
+Execution time: 2.2638 ms
+
+[RVV Implementation (LMUL=4)]
+Execution time: 1.7353 ms
+
+[RVV Implementation (LMUL=8)]
+Execution time: 1.3074 ms
+
+========== Test Completed ==========
+
+Performance Summary:
+RVV (LMUL=1) - Average execution time: 1.1531 ms
+RVV (LMUL=2) - Average execution time: 0.8249 ms
+RVV (LMUL=4) - Average execution time: 0.6195 ms
+RVV (LMUL=8) - Average execution time: 0.4865 ms
+
+

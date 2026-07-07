@@ -1,0 +1,132 @@
+========================================
+算子: grouped-query-attention
+测试时间: 2026-01-06 18:05:29
+========================================
+
+----------------------------------------
+可执行文件: grouped-query-attention_gcc
+编译器: gcc
+----------------------------------------
+========== Grouped Query Attention (GQA) Test ==========
+
+Test Results:
+  Total configurations tested: 3
+  Average execution time (all configs): 84.3887 ms
+
+
+----------------------------------------
+可执行文件: grouped-query-attention_gcco2
+编译器: gcco2
+----------------------------------------
+========== Grouped Query Attention (GQA) Test ==========
+
+Test Results:
+  Total configurations tested: 3
+  Average execution time (all configs): 13.6295 ms
+
+
+----------------------------------------
+可执行文件: grouped-query-attention_gcco3
+编译器: gcco3
+----------------------------------------
+========== Grouped Query Attention (GQA) Test ==========
+
+Test Results:
+  Total configurations tested: 3
+  Average execution time (all configs): 11.7035 ms
+
+
+----------------------------------------
+可执行文件: grouped-query-attention-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== Grouped Query Attention (GQA) Test - All LMUL Variants ==========
+
+Configuration 1: batch=1, seq_len=8, Q_heads=2, KV_heads=2, hidden=128
+======================================================
+Configuration 2: batch=4, seq_len=16, Q_heads=4, KV_heads=4, hidden=256
+======================================================
+Configuration 3: batch=8, seq_len=32, Q_heads=8, KV_heads=8, hidden=512
+======================================================
+
+========== Execution Time Summary ==========
+Average time for each LMUL across all 3 test cases:
+
+LMUL=1: 4.5358 ms
+LMUL=2: 3.6873 ms
+LMUL=4: 3.5025 ms
+LMUL=8: 3.5001 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: grouped-query-attention_clango2
+编译器: clango2
+----------------------------------------
+========== Grouped Query Attention (GQA) Test ==========
+
+Test Results:
+  Total configurations tested: 3
+  Average execution time (all configs): 8.7867 ms
+
+
+----------------------------------------
+可执行文件: grouped-query-attention_clango3
+编译器: clango3
+----------------------------------------
+========== Grouped Query Attention (GQA) Test ==========
+
+Test Results:
+  Total configurations tested: 3
+  Average execution time (all configs): 8.6959 ms
+
+
+----------------------------------------
+可执行文件: grouped-query-attention-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== Grouped Query Attention (GQA) Test - All LMUL Variants ==========
+
+Configuration 1: batch=1, seq_len=8, Q_heads=2, KV_heads=2, hidden=128
+======================================================
+Configuration 2: batch=4, seq_len=16, Q_heads=4, KV_heads=4, hidden=256
+======================================================
+Configuration 3: batch=8, seq_len=32, Q_heads=8, KV_heads=8, hidden=512
+======================================================
+
+========== Execution Time Summary ==========
+Average time for each LMUL across all 3 test cases:
+
+LMUL=1: 4.7406 ms
+LMUL=2: 3.8779 ms
+LMUL=4: 3.6504 ms
+LMUL=8: 3.7037 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: grouped-query-attention-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== Grouped Query Attention (GQA) Test - All LMUL Variants ==========
+
+Configuration 1: batch=1, seq_len=8, Q_heads=2, KV_heads=2, hidden=128
+======================================================
+Configuration 2: batch=4, seq_len=16, Q_heads=4, KV_heads=4, hidden=256
+======================================================
+Configuration 3: batch=8, seq_len=32, Q_heads=8, KV_heads=8, hidden=512
+======================================================
+
+========== Execution Time Summary ==========
+Average time for each LMUL across all 3 test cases:
+
+LMUL=1: 34.3324 ms
+LMUL=2: 23.5113 ms
+LMUL=4: 17.1294 ms
+LMUL=8: 14.2263 ms
+
+========== Test Complete ==========
+
+

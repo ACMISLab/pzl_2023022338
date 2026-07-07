@@ -1,0 +1,220 @@
+========================================
+算子: matmul
+测试时间: 2026-01-06 18:09:41
+========================================
+
+----------------------------------------
+可执行文件: matmulint8int8_gcc
+编译器: gcc
+----------------------------------------
+MatMulInt8Int8(scalar) average: 1120.626777 ms/call (total 44825.07 ms, 40 calls)
+
+
+----------------------------------------
+可执行文件: matmulint8int8_gcco2
+编译器: gcco2
+----------------------------------------
+MatMulInt8Int8(scalar) average: 54.976947 ms/call (total 2199.08 ms, 40 calls)
+
+
+----------------------------------------
+可执行文件: matmulint8int8_gcco3
+编译器: gcco3
+----------------------------------------
+MatMulInt8Int8(scalar) average: 56.305455 ms/call (total 2252.22 ms, 40 calls)
+
+
+----------------------------------------
+可执行文件: matmulint8int8-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== MatMulInt8Int8 RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  q/attn proj (4096->4096): 5.579876 ms/call
+  k/v proj (4096->1024): 1.363725 ms/call
+  ffn up (4096->11008): 14.802080 ms/call
+  ffn down (11008->4096): 15.508330 ms/call
+  lm head (4096->32000): 42.161704 ms/call
+  q/attn proj, batch=4 (4096->4096): 22.297129 ms/call
+  k/v proj, batch=8 (4096->1024): 11.117002 ms/call
+  ffn up, batch=2 (4096->11008): 29.524834 ms/call
+  Average:    17.794335 ms/call (total 711.77 ms, 40 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  q/attn proj (4096->4096): 4.822409 ms/call
+  k/v proj (4096->1024): 1.169114 ms/call
+  ffn up (4096->11008): 12.581328 ms/call
+  ffn down (11008->4096): 14.589352 ms/call
+  lm head (4096->32000): 36.939856 ms/call
+  q/attn proj, batch=4 (4096->4096): 20.173703 ms/call
+  k/v proj, batch=8 (4096->1024): 9.926254 ms/call
+  ffn up, batch=2 (4096->11008): 26.835000 ms/call
+  Average:    15.879627 ms/call (total 635.19 ms, 40 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  q/attn proj (4096->4096): 4.170509 ms/call
+  k/v proj (4096->1024): 1.047788 ms/call
+  ffn up (4096->11008): 11.625549 ms/call
+  ffn down (11008->4096): 11.818210 ms/call
+  lm head (4096->32000): 33.294053 ms/call
+  q/attn proj, batch=4 (4096->4096): 17.278926 ms/call
+  k/v proj, batch=8 (4096->1024): 8.676347 ms/call
+  ffn up, batch=2 (4096->11008): 22.670241 ms/call
+  Average:    13.822703 ms/call (total 552.91 ms, 40 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  q/attn proj (4096->4096): 6.809332 ms/call
+  k/v proj (4096->1024): 1.752438 ms/call
+  ffn up (4096->11008): 19.152240 ms/call
+  ffn down (11008->4096): 19.432551 ms/call
+  lm head (4096->32000): 62.664481 ms/call
+  q/attn proj, batch=4 (4096->4096): 27.653942 ms/call
+  k/v proj, batch=8 (4096->1024): 13.758916 ms/call
+  ffn up, batch=2 (4096->11008): 39.080838 ms/call
+  Average:    23.788092 ms/call (total 951.52 ms, 40 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 8 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: matmulint8int8_clango2
+编译器: clango2
+----------------------------------------
+MatMulInt8Int8(scalar) average: 27.543992 ms/call (total 1101.76 ms, 40 calls)
+
+
+----------------------------------------
+可执行文件: matmulint8int8_clango3
+编译器: clango3
+----------------------------------------
+MatMulInt8Int8(scalar) average: 27.957618 ms/call (total 1118.30 ms, 40 calls)
+
+
+----------------------------------------
+可执行文件: matmulint8int8-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== MatMulInt8Int8 RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  q/attn proj (4096->4096): 5.525166 ms/call
+  k/v proj (4096->1024): 1.345516 ms/call
+  ffn up (4096->11008): 14.547333 ms/call
+  ffn down (11008->4096): 15.034513 ms/call
+  lm head (4096->32000): 42.210605 ms/call
+  q/attn proj, batch=4 (4096->4096): 21.887704 ms/call
+  k/v proj, batch=8 (4096->1024): 10.831338 ms/call
+  ffn up, batch=2 (4096->11008): 28.730460 ms/call
+  Average:    17.514079 ms/call (total 700.56 ms, 40 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  q/attn proj (4096->4096): 4.801849 ms/call
+  k/v proj (4096->1024): 1.179381 ms/call
+  ffn up (4096->11008): 12.553517 ms/call
+  ffn down (11008->4096): 12.817170 ms/call
+  lm head (4096->32000): 35.938487 ms/call
+  q/attn proj, batch=4 (4096->4096): 19.183204 ms/call
+  k/v proj, batch=8 (4096->1024): 9.472438 ms/call
+  ffn up, batch=2 (4096->11008): 25.147325 ms/call
+  Average:    15.136671 ms/call (total 605.47 ms, 40 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  q/attn proj (4096->4096): 4.189833 ms/call
+  k/v proj (4096->1024): 1.021762 ms/call
+  ffn up (4096->11008): 10.909264 ms/call
+  ffn down (11008->4096): 11.534704 ms/call
+  lm head (4096->32000): 31.450800 ms/call
+  q/attn proj, batch=4 (4096->4096): 16.802908 ms/call
+  k/v proj, batch=8 (4096->1024): 8.209298 ms/call
+  ffn up, batch=2 (4096->11008): 22.052629 ms/call
+  Average:    13.271400 ms/call (total 530.86 ms, 40 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  q/attn proj (4096->4096): 4.283509 ms/call
+  k/v proj (4096->1024): 1.054854 ms/call
+  ffn up (4096->11008): 11.236509 ms/call
+  ffn down (11008->4096): 11.838708 ms/call
+  lm head (4096->32000): 32.281509 ms/call
+  q/attn proj, batch=4 (4096->4096): 17.201446 ms/call
+  k/v proj, batch=8 (4096->1024): 8.455292 ms/call
+  ffn up, batch=2 (4096->11008): 22.661603 ms/call
+  Average:    13.626679 ms/call (total 545.07 ms, 40 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 8 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: matmulint8int8-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== MatMulInt8Int8 RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  q/attn proj (4096->4096): 54.826343 ms/call
+  k/v proj (4096->1024): 13.936724 ms/call
+  ffn up (4096->11008): 145.958550 ms/call
+  ffn down (11008->4096): 137.576200 ms/call
+  lm head (4096->32000): 420.469286 ms/call
+  q/attn proj, batch=4 (4096->4096): 216.561042 ms/call
+  k/v proj, batch=8 (4096->1024): 103.958541 ms/call
+  ffn up, batch=2 (4096->11008): 287.417455 ms/call
+  Average:    172.588018 ms/call (total 6903.52 ms, 40 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  q/attn proj (4096->4096): 33.318153 ms/call
+  k/v proj (4096->1024): 8.334365 ms/call
+  ffn up (4096->11008): 89.188998 ms/call
+  ffn down (11008->4096): 89.535743 ms/call
+  lm head (4096->32000): 258.967745 ms/call
+  q/attn proj, batch=4 (4096->4096): 133.215850 ms/call
+  k/v proj, batch=8 (4096->1024): 66.553045 ms/call
+  ffn up, batch=2 (4096->11008): 178.060704 ms/call
+  Average:    107.146825 ms/call (total 4285.87 ms, 40 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  q/attn proj (4096->4096): 24.254595 ms/call
+  k/v proj (4096->1024): 6.036396 ms/call
+  ffn up (4096->11008): 65.333088 ms/call
+  ffn down (11008->4096): 65.464681 ms/call
+  lm head (4096->32000): 189.823864 ms/call
+  q/attn proj, batch=4 (4096->4096): 96.769549 ms/call
+  k/v proj, batch=8 (4096->1024): 48.298394 ms/call
+  ffn up, batch=2 (4096->11008): 130.175593 ms/call
+  Average:    78.269520 ms/call (total 3130.78 ms, 40 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  q/attn proj (4096->4096): 29.428738 ms/call
+  k/v proj (4096->1024): 7.332336 ms/call
+  ffn up (4096->11008): 78.756286 ms/call
+  ffn down (11008->4096): 79.809548 ms/call
+  lm head (4096->32000): 229.061654 ms/call
+  q/attn proj, batch=4 (4096->4096): 117.278796 ms/call
+  k/v proj, batch=8 (4096->1024): 58.491388 ms/call
+  ffn up, batch=2 (4096->11008): 156.478599 ms/call
+  Average:    94.579668 ms/call (total 3783.19 ms, 40 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 8 different test cases
+✓ 5 iterations per test case
+
+

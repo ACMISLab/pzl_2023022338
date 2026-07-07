@@ -1,0 +1,184 @@
+========================================
+算子: swiglu
+测试时间: 2026-01-06 18:38:26
+========================================
+
+----------------------------------------
+可执行文件: swiglu_gcc
+编译器: gcc
+----------------------------------------
+swiglu(scalar) average: 2.064966 ms/call (total 1032.48 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: swiglu_gcco2
+编译器: gcco2
+----------------------------------------
+swiglu(scalar) average: 1.443454 ms/call (total 721.73 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: swiglu_gcco3
+编译器: gcco3
+----------------------------------------
+swiglu(scalar) average: 1.443373 ms/call (total 721.69 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: swiglu-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== SwiGLU RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.035942 ms/call
+  Size 8192:     0.070304 ms/call
+  Size 16384:     0.139336 ms/call
+  Size 32768:     0.284148 ms/call
+  Size 65536:     0.617825 ms/call
+  Average:    0.229511 ms/call (total 114.76 ms, 500 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.027203 ms/call
+  Size 8192:     0.053600 ms/call
+  Size 16384:     0.105859 ms/call
+  Size 32768:     0.213219 ms/call
+  Size 65536:     0.429270 ms/call
+  Average:    0.165830 ms/call (total 82.92 ms, 500 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.024923 ms/call
+  Size 8192:     0.049530 ms/call
+  Size 16384:     0.098094 ms/call
+  Size 32768:     0.196170 ms/call
+  Size 65536:     0.393895 ms/call
+  Average:    0.152523 ms/call (total 76.26 ms, 500 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.030319 ms/call
+  Size 8192:     0.062364 ms/call
+  Size 16384:     0.124262 ms/call
+  Size 32768:     0.249165 ms/call
+  Size 65536:     0.501176 ms/call
+  Average:    0.193457 ms/call (total 96.73 ms, 500 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 100 iterations per size
+
+
+----------------------------------------
+可执行文件: swiglu_clango2
+编译器: clango2
+----------------------------------------
+swiglu(scalar) average: 0.274964 ms/call (total 137.48 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: swiglu_clango3
+编译器: clango3
+----------------------------------------
+swiglu(scalar) average: 0.274700 ms/call (total 137.35 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: swiglu-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== SwiGLU RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.042193 ms/call
+  Size 8192:     0.082877 ms/call
+  Size 16384:     0.166311 ms/call
+  Size 32768:     0.334238 ms/call
+  Size 65536:     0.705820 ms/call
+  Average:    0.266288 ms/call (total 133.14 ms, 500 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.032352 ms/call
+  Size 8192:     0.065075 ms/call
+  Size 16384:     0.126391 ms/call
+  Size 32768:     0.255631 ms/call
+  Size 65536:     0.504638 ms/call
+  Average:    0.196817 ms/call (total 98.41 ms, 500 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.028461 ms/call
+  Size 8192:     0.060411 ms/call
+  Size 16384:     0.120366 ms/call
+  Size 32768:     0.240350 ms/call
+  Size 65536:     0.478764 ms/call
+  Average:    0.185670 ms/call (total 92.84 ms, 500 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.037097 ms/call
+  Size 8192:     0.076384 ms/call
+  Size 16384:     0.151873 ms/call
+  Size 32768:     0.304661 ms/call
+  Size 65536:     0.611302 ms/call
+  Average:    0.236263 ms/call (total 118.13 ms, 500 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 100 iterations per size
+
+
+----------------------------------------
+可执行文件: swiglu-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== SwiGLU RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.291891 ms/call
+  Size 8192:     0.581636 ms/call
+  Size 16384:     1.160101 ms/call
+  Size 32768:     2.326218 ms/call
+  Size 65536:     4.667744 ms/call
+  Average:    1.805518 ms/call (total 902.76 ms, 500 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.194162 ms/call
+  Size 8192:     0.384910 ms/call
+  Size 16384:     0.769574 ms/call
+  Size 32768:     1.542401 ms/call
+  Size 65536:     3.096386 ms/call
+  Average:    1.197487 ms/call (total 598.74 ms, 500 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.142065 ms/call
+  Size 8192:     0.281062 ms/call
+  Size 16384:     0.561444 ms/call
+  Size 32768:     1.123587 ms/call
+  Size 65536:     2.255801 ms/call
+  Average:    0.872792 ms/call (total 436.40 ms, 500 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.123215 ms/call
+  Size 8192:     0.242201 ms/call
+  Size 16384:     0.483508 ms/call
+  Size 32768:     0.968534 ms/call
+  Size 65536:     1.944717 ms/call
+  Average:    0.752435 ms/call (total 376.22 ms, 500 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 100 iterations per size
+
+

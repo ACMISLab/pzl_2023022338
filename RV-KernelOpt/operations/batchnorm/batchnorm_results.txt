@@ -1,0 +1,214 @@
+========================================
+算子: batchnorm
+测试时间: 2026-01-06 17:57:56
+========================================
+
+----------------------------------------
+可执行文件: BatchNorm_gcc
+编译器: gcc
+----------------------------------------
+========== BatchNorm Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 5
+  Average execution time (all configs): 0.7458 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: BatchNorm_gcco2
+编译器: gcco2
+----------------------------------------
+========== BatchNorm Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 5
+  Average execution time (all configs): 0.0918 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: BatchNorm_gcco3
+编译器: gcco3
+----------------------------------------
+========== BatchNorm Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 5
+  Average execution time (all configs): 0.0913 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: BatchNorm-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== Batch Normalization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (2x64): 0.000950 ms/call
+  small-med (4x128): 0.002925 ms/call
+  medium (8x256): 0.011050 ms/call
+  large (16x512): 0.043634 ms/call
+  xlarge (32x1024): 0.180169 ms/call
+  Average:    0.047745 ms/call (total 1.19 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (2x64): 0.000633 ms/call
+  small-med (4x128): 0.002075 ms/call
+  medium (8x256): 0.007717 ms/call
+  large (16x512): 0.030442 ms/call
+  xlarge (32x1024): 0.122610 ms/call
+  Average:    0.032695 ms/call (total 0.82 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (2x64): 0.000533 ms/call
+  small-med (4x128): 0.001708 ms/call
+  medium (8x256): 0.006250 ms/call
+  large (16x512): 0.025025 ms/call
+  xlarge (32x1024): 0.108934 ms/call
+  Average:    0.028490 ms/call (total 0.71 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (2x64): 0.000492 ms/call
+  small-med (4x128): 0.001567 ms/call
+  medium (8x256): 0.005708 ms/call
+  large (16x512): 0.022734 ms/call
+  xlarge (32x1024): 0.101593 ms/call
+  Average:    0.026419 ms/call (total 0.66 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: BatchNorm_clango2
+编译器: clango2
+----------------------------------------
+========== BatchNorm Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 5
+  Average execution time (all configs): 0.0766 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: BatchNorm_clango3
+编译器: clango3
+----------------------------------------
+========== BatchNorm Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 5
+  Average execution time (all configs): 0.0352 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: BatchNorm-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== Batch Normalization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (2x64): 0.000925 ms/call
+  small-med (4x128): 0.002908 ms/call
+  medium (8x256): 0.011125 ms/call
+  large (16x512): 0.044242 ms/call
+  xlarge (32x1024): 0.182144 ms/call
+  Average:    0.048269 ms/call (total 1.21 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (2x64): 0.000625 ms/call
+  small-med (4x128): 0.002042 ms/call
+  medium (8x256): 0.007575 ms/call
+  large (16x512): 0.030334 ms/call
+  xlarge (32x1024): 0.121326 ms/call
+  Average:    0.032380 ms/call (total 0.81 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (2x64): 0.000567 ms/call
+  small-med (4x128): 0.001642 ms/call
+  medium (8x256): 0.005975 ms/call
+  large (16x512): 0.023925 ms/call
+  xlarge (32x1024): 0.112168 ms/call
+  Average:    0.028855 ms/call (total 0.72 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (2x64): 0.000492 ms/call
+  small-med (4x128): 0.001450 ms/call
+  medium (8x256): 0.005292 ms/call
+  large (16x512): 0.021067 ms/call
+  xlarge (32x1024): 0.098576 ms/call
+  Average:    0.025375 ms/call (total 0.63 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: BatchNorm-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== Batch Normalization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (2x64): 0.006542 ms/call
+  small-med (4x128): 0.024367 ms/call
+  medium (8x256): 0.095859 ms/call
+  large (16x512): 0.384746 ms/call
+  xlarge (32x1024): 1.538175 ms/call
+  Average:    0.409938 ms/call (total 10.25 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (2x64): 0.003967 ms/call
+  small-med (4x128): 0.014967 ms/call
+  medium (8x256): 0.058551 ms/call
+  large (16x512): 0.233203 ms/call
+  xlarge (32x1024): 0.931943 ms/call
+  Average:    0.248526 ms/call (total 6.21 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (2x64): 0.002725 ms/call
+  small-med (4x128): 0.010042 ms/call
+  medium (8x256): 0.038675 ms/call
+  large (16x512): 0.165393 ms/call
+  xlarge (32x1024): 0.614223 ms/call
+  Average:    0.166212 ms/call (total 4.16 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (2x64): 0.002192 ms/call
+  small-med (4x128): 0.007875 ms/call
+  medium (8x256): 0.029909 ms/call
+  large (16x512): 0.123760 ms/call
+  xlarge (32x1024): 0.476138 ms/call
+  Average:    0.127975 ms/call (total 3.20 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+

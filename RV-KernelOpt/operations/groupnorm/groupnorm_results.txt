@@ -1,0 +1,214 @@
+========================================
+算子: groupnorm
+测试时间: 2026-01-06 18:05:37
+========================================
+
+----------------------------------------
+可执行文件: GroupNorm_gcc
+编译器: gcc
+----------------------------------------
+========== GroupNorm Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 5
+  Average execution time (all configs): 5.7300 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: GroupNorm_gcco2
+编译器: gcco2
+----------------------------------------
+========== GroupNorm Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 5
+  Average execution time (all configs): 0.3032 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: GroupNorm_gcco3
+编译器: gcco3
+----------------------------------------
+========== GroupNorm Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 5
+  Average execution time (all configs): 0.3471 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: GroupNorm-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== Group Normalization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (1x6x3x3, G=2): 0.001175 ms/call
+  small-med (2x12x4x4, G=4): 0.004575 ms/call
+  medium (4x32x8x8, G=4): 0.044017 ms/call
+  large (2x64x16x16, G=8): 0.166227 ms/call
+  xlarge (1x128x32x32, G=16): 0.681767 ms/call
+  Average:    0.179552 ms/call (total 4.49 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (1x6x3x3, G=2): 0.001217 ms/call
+  small-med (2x12x4x4, G=4): 0.005842 ms/call
+  medium (4x32x8x8, G=4): 0.057351 ms/call
+  large (2x64x16x16, G=8): 0.112210 ms/call
+  xlarge (1x128x32x32, G=16): 0.483581 ms/call
+  Average:    0.132040 ms/call (total 3.30 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (1x6x3x3, G=2): 0.001750 ms/call
+  small-med (2x12x4x4, G=4): 0.008725 ms/call
+  medium (4x32x8x8, G=4): 0.088934 ms/call
+  large (2x64x16x16, G=8): 0.181802 ms/call
+  xlarge (1x128x32x32, G=16): 0.517432 ms/call
+  Average:    0.159729 ms/call (total 3.99 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (1x6x3x3, G=2): 0.003042 ms/call
+  small-med (2x12x4x4, G=4): 0.015650 ms/call
+  medium (4x32x8x8, G=4): 0.167077 ms/call
+  large (2x64x16x16, G=8): 0.340213 ms/call
+  xlarge (1x128x32x32, G=16): 0.800877 ms/call
+  Average:    0.265372 ms/call (total 6.63 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: GroupNorm_clango2
+编译器: clango2
+----------------------------------------
+========== GroupNorm Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 5
+  Average execution time (all configs): 0.2841 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: GroupNorm_clango3
+编译器: clango3
+----------------------------------------
+========== GroupNorm Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 5
+  Average execution time (all configs): 0.1628 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: GroupNorm-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== Group Normalization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (1x6x3x3, G=2): 0.001233 ms/call
+  small-med (2x12x4x4, G=4): 0.005475 ms/call
+  medium (4x32x8x8, G=4): 0.054967 ms/call
+  large (2x64x16x16, G=8): 0.208328 ms/call
+  xlarge (1x128x32x32, G=16): 0.868186 ms/call
+  Average:    0.227638 ms/call (total 5.69 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (1x6x3x3, G=2): 0.001558 ms/call
+  small-med (2x12x4x4, G=4): 0.007450 ms/call
+  medium (4x32x8x8, G=4): 0.080409 ms/call
+  large (2x64x16x16, G=8): 0.168977 ms/call
+  xlarge (1x128x32x32, G=16): 0.758193 ms/call
+  Average:    0.203318 ms/call (total 5.08 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (1x6x3x3, G=2): 0.002308 ms/call
+  small-med (2x12x4x4, G=4): 0.011684 ms/call
+  medium (4x32x8x8, G=4): 0.126860 ms/call
+  large (2x64x16x16, G=8): 0.263920 ms/call
+  xlarge (1x128x32x32, G=16): 0.626808 ms/call
+  Average:    0.206316 ms/call (total 5.16 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (1x6x3x3, G=2): 0.004200 ms/call
+  small-med (2x12x4x4, G=4): 0.021459 ms/call
+  medium (4x32x8x8, G=4): 0.237037 ms/call
+  large (2x64x16x16, G=8): 0.474123 ms/call
+  xlarge (1x128x32x32, G=16): 0.996080 ms/call
+  Average:    0.346580 ms/call (total 8.66 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: GroupNorm-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== Group Normalization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (1x6x3x3, G=2): 0.009767 ms/call
+  small-med (2x12x4x4, G=4): 0.049634 ms/call
+  medium (4x32x8x8, G=4): 0.525682 ms/call
+  large (2x64x16x16, G=8): 2.002893 ms/call
+  xlarge (1x128x32x32, G=16): 7.796386 ms/call
+  Average:    2.076872 ms/call (total 51.92 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (1x6x3x3, G=2): 0.010983 ms/call
+  small-med (2x12x4x4, G=4): 0.057201 ms/call
+  medium (4x32x8x8, G=4): 0.607250 ms/call
+  large (2x64x16x16, G=8): 1.209583 ms/call
+  xlarge (1x128x32x32, G=16): 4.760388 ms/call
+  Average:    1.329081 ms/call (total 33.23 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (1x6x3x3, G=2): 0.013600 ms/call
+  small-med (2x12x4x4, G=4): 0.070751 ms/call
+  medium (4x32x8x8, G=4): 0.754918 ms/call
+  large (2x64x16x16, G=8): 1.514170 ms/call
+  xlarge (1x128x32x32, G=16): 3.078399 ms/call
+  Average:    1.086368 ms/call (total 27.16 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (1x6x3x3, G=2): 0.019175 ms/call
+  small-med (2x12x4x4, G=4): 0.100610 ms/call
+  medium (4x32x8x8, G=4): 1.068181 ms/call
+  large (2x64x16x16, G=8): 2.138770 ms/call
+  xlarge (1x128x32x32, G=16): 4.393516 ms/call
+  Average:    1.544050 ms/call (total 38.60 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+

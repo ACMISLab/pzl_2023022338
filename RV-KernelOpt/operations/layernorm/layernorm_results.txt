@@ -1,0 +1,184 @@
+========================================
+算子: layernorm
+测试时间: 2026-01-06 18:05:41
+========================================
+
+----------------------------------------
+可执行文件: layernorm_gcc
+编译器: gcc
+----------------------------------------
+layernorm_fp32(scalar) average: 0.601439 ms/call (total 3007.20 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: layernorm_gcco2
+编译器: gcco2
+----------------------------------------
+layernorm_fp32(scalar) average: 0.067796 ms/call (total 338.98 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: layernorm_gcco3
+编译器: gcco3
+----------------------------------------
+layernorm_fp32(scalar) average: 0.066885 ms/call (total 334.42 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: layernorm-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== Layer Normalization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (2048): 0.009317 ms/call
+  small-med (4096): 0.020167 ms/call
+  medium (8192): 0.040534 ms/call
+  large (11008): 0.043542 ms/call
+  xlarge (16384): 0.111418 ms/call
+  Average:    0.044996 ms/call (total 1.12 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (2048): 0.006008 ms/call
+  small-med (4096): 0.015825 ms/call
+  medium (8192): 0.031950 ms/call
+  large (11008): 0.037084 ms/call
+  xlarge (16384): 0.072151 ms/call
+  Average:    0.032604 ms/call (total 0.82 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (2048): 0.004825 ms/call
+  small-med (4096): 0.012742 ms/call
+  medium (8192): 0.029950 ms/call
+  large (11008): 0.033267 ms/call
+  xlarge (16384): 0.061943 ms/call
+  Average:    0.028545 ms/call (total 0.71 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (2048): 0.004325 ms/call
+  small-med (4096): 0.012142 ms/call
+  medium (8192): 0.026217 ms/call
+  large (11008): 0.029975 ms/call
+  xlarge (16384): 0.057317 ms/call
+  Average:    0.025995 ms/call (total 0.65 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: layernorm_clango2
+编译器: clango2
+----------------------------------------
+layernorm_fp32(scalar) average: 0.053085 ms/call (total 265.42 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: layernorm_clango3
+编译器: clango3
+----------------------------------------
+layernorm_fp32(scalar) average: 0.054131 ms/call (total 270.66 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: layernorm-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== Layer Normalization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (2048): 0.009350 ms/call
+  small-med (4096): 0.019725 ms/call
+  medium (8192): 0.038800 ms/call
+  large (11008): 0.066984 ms/call
+  xlarge (16384): 0.104885 ms/call
+  Average:    0.047949 ms/call (total 1.20 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (2048): 0.005858 ms/call
+  small-med (4096): 0.014434 ms/call
+  medium (8192): 0.034301 ms/call
+  large (11008): 0.037850 ms/call
+  xlarge (16384): 0.074551 ms/call
+  Average:    0.033399 ms/call (total 0.83 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (2048): 0.004567 ms/call
+  small-med (4096): 0.013058 ms/call
+  medium (8192): 0.029225 ms/call
+  large (11008): 0.032617 ms/call
+  xlarge (16384): 0.055559 ms/call
+  Average:    0.027005 ms/call (total 0.68 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (2048): 0.003967 ms/call
+  small-med (4096): 0.011608 ms/call
+  medium (8192): 0.026884 ms/call
+  large (11008): 0.030559 ms/call
+  xlarge (16384): 0.059109 ms/call
+  Average:    0.026425 ms/call (total 0.66 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: layernorm-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== Layer Normalization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (2048): 0.070809 ms/call
+  small-med (4096): 0.139719 ms/call
+  medium (8192): 0.281504 ms/call
+  large (11008): 0.372130 ms/call
+  xlarge (16384): 0.558324 ms/call
+  Average:    0.284497 ms/call (total 7.11 ms, 25 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (2048): 0.042126 ms/call
+  small-med (4096): 0.085626 ms/call
+  medium (8192): 0.170302 ms/call
+  large (11008): 0.227820 ms/call
+  xlarge (16384): 0.339071 ms/call
+  Average:    0.172989 ms/call (total 4.32 ms, 25 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (2048): 0.027634 ms/call
+  small-med (4096): 0.058384 ms/call
+  medium (8192): 0.116068 ms/call
+  large (11008): 0.154694 ms/call
+  xlarge (16384): 0.228845 ms/call
+  Average:    0.117125 ms/call (total 2.93 ms, 25 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (2048): 0.021250 ms/call
+  small-med (4096): 0.046726 ms/call
+  medium (8192): 0.090309 ms/call
+  large (11008): 0.120843 ms/call
+  xlarge (16384): 0.178177 ms/call
+  Average:    0.091461 ms/call (total 2.29 ms, 25 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different test cases
+✓ 5 iterations per test case
+
+

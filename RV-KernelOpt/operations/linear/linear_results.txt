@@ -1,0 +1,226 @@
+========================================
+算子: linear
+测试时间: 2026-01-06 18:05:45
+========================================
+
+----------------------------------------
+可执行文件: linear_gcc
+编译器: gcc
+----------------------------------------
+========== Linear Layer - Scalar Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 6
+  Average execution time (all configs): 287.9143 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: linear_gcco2
+编译器: gcco2
+----------------------------------------
+========== Linear Layer - Scalar Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 6
+  Average execution time (all configs): 35.2249 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: linear_gcco3
+编译器: gcco3
+----------------------------------------
+========== Linear Layer - Scalar Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 6
+  Average execution time (all configs): 35.1693 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: linear-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== Linear Layer (y = x @ W^T + b) RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (1×64→32): 0.002517 ms/call
+  small-med (2×128→64): 0.018792 ms/call
+  medium (4×256→128): 0.155285 ms/call
+  medium-lg (8×512→256): 1.240741 ms/call
+  large (16×1024→512): 10.159152 ms/call
+  xlarge (32×2048→1024): 94.158100 ms/call
+  Average:    17.622431 ms/call (total 528.67 ms, 30 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (1×64→32): 0.001750 ms/call
+  small-med (2×128→64): 0.014192 ms/call
+  medium (4×256→128): 0.123143 ms/call
+  medium-lg (8×512→256): 1.026646 ms/call
+  large (16×1024→512): 8.534148 ms/call
+  xlarge (32×2048→1024): 81.006678 ms/call
+  Average:    15.117760 ms/call (total 453.53 ms, 30 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (1×64→32): 0.001917 ms/call
+  small-med (2×128→64): 0.013692 ms/call
+  medium (4×256→128): 0.105343 ms/call
+  medium-lg (8×512→256): 0.874528 ms/call
+  large (16×1024→512): 7.252565 ms/call
+  xlarge (32×2048→1024): 71.130371 ms/call
+  Average:    13.229736 ms/call (total 396.89 ms, 30 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (1×64→32): 0.003350 ms/call
+  small-med (2×128→64): 0.019075 ms/call
+  medium (4×256→128): 0.126518 ms/call
+  medium-lg (8×512→256): 0.939378 ms/call
+  large (16×1024→512): 7.433526 ms/call
+  xlarge (32×2048→1024): 70.987777 ms/call
+  Average:    13.251604 ms/call (total 397.55 ms, 30 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 6 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: linear_clango2
+编译器: clango2
+----------------------------------------
+========== Linear Layer - Scalar Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 6
+  Average execution time (all configs): 0.0000 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: linear_clango3
+编译器: clango3
+----------------------------------------
+========== Linear Layer - Scalar Implementation Test ==========
+
+Test Results:
+  Total configurations tested: 6
+  Average execution time (all configs): 0.0000 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: linear-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== Linear Layer (y = x @ W^T + b) RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (1×64→32): 0.002392 ms/call
+  small-med (2×128→64): 0.017084 ms/call
+  medium (4×256→128): 0.140743 ms/call
+  medium-lg (8×512→256): 1.184606 ms/call
+  large (16×1024→512): 9.187331 ms/call
+  xlarge (32×2048→1024): 87.369257 ms/call
+  Average:    16.316902 ms/call (total 489.51 ms, 30 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (1×64→32): 0.001767 ms/call
+  small-med (2×128→64): 0.014000 ms/call
+  medium (4×256→128): 0.107843 ms/call
+  medium-lg (8×512→256): 0.848486 ms/call
+  large (16×1024→512): 7.730005 ms/call
+  xlarge (32×2048→1024): 71.540601 ms/call
+  Average:    13.373783 ms/call (total 401.21 ms, 30 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (1×64→32): 0.001883 ms/call
+  small-med (2×128→64): 0.013658 ms/call
+  medium (4×256→128): 0.103593 ms/call
+  medium-lg (8×512→256): 0.833544 ms/call
+  large (16×1024→512): 7.070071 ms/call
+  xlarge (32×2048→1024): 69.750170 ms/call
+  Average:    12.962153 ms/call (total 388.86 ms, 30 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (1×64→32): 0.002367 ms/call
+  small-med (2×128→64): 0.015434 ms/call
+  medium (4×256→128): 0.106785 ms/call
+  medium-lg (8×512→256): 0.976621 ms/call
+  large (16×1024→512): 7.144506 ms/call
+  xlarge (32×2048→1024): 68.853359 ms/call
+  Average:    12.849845 ms/call (total 385.50 ms, 30 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 6 different test cases
+✓ 5 iterations per test case
+
+
+----------------------------------------
+可执行文件: linear-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== Linear Layer (y = x @ W^T + b) RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  small (1×64→32): 0.025309 ms/call
+  small-med (2×128→64): 0.214328 ms/call
+  medium (4×256→128): 1.454485 ms/call
+  medium-lg (8×512→256): 11.455960 ms/call
+  large (16×1024→512): 91.774694 ms/call
+  xlarge (32×2048→1024): 744.033455 ms/call
+  Average:    141.493038 ms/call (total 4244.79 ms, 30 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  small (1×64→32): 0.017300 ms/call
+  small-med (2×128→64): 0.125060 ms/call
+  medium (4×256→128): 0.936503 ms/call
+  medium-lg (8×512→256): 7.295091 ms/call
+  large (16×1024→512): 58.327343 ms/call
+  xlarge (32×2048→1024): 479.016981 ms/call
+  Average:    90.953046 ms/call (total 2728.59 ms, 30 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  small (1×64→32): 0.012950 ms/call
+  small-med (2×128→64): 0.089768 ms/call
+  medium (4×256→128): 0.645783 ms/call
+  medium-lg (8×512→256): 4.877986 ms/call
+  large (16×1024→512): 38.840500 ms/call
+  xlarge (32×2048→1024): 323.502567 ms/call
+  Average:    61.328259 ms/call (total 1839.85 ms, 30 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  small (1×64→32): 0.011992 ms/call
+  small-med (2×128→64): 0.078584 ms/call
+  medium (4×256→128): 0.529365 ms/call
+  medium-lg (8×512→256): 3.962191 ms/call
+  large (16×1024→512): 31.257347 ms/call
+  xlarge (32×2048→1024): 263.993601 ms/call
+  Average:    49.972180 ms/call (total 1499.17 ms, 30 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 6 different test cases
+✓ 5 iterations per test case
+
+

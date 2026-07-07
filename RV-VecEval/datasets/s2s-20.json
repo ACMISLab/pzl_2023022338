@@ -1,0 +1,82 @@
+[
+    {
+        "prompt": " Generate a humorous pun using the word \"fruit\". ",
+        "max_tokens": 28
+    },
+    {
+        "prompt": " Output the fifth number in the Fibonacci sequence. ",
+        "max_tokens": 18
+    },
+    {
+        "prompt": " Can you tell me five animals that lay eggs? ",
+        "max_tokens": 41
+    },
+    {
+        "prompt": " Edit this sentence to make it more concise: \"The red and yellow flowers were growing in the garden\". ",
+        "max_tokens": 34
+    },
+    {
+        "prompt": " Classify the following sentence as an interrogative or a declarative sentence.\n\nHow are you doing today? ",
+        "max_tokens": 39
+    },
+    {
+        "prompt": " Re-write the following sentence to make it more concise:\n\nThe way the breeze scarped across the ocean surface was beautiful. ",
+        "max_tokens": 36
+    },
+    {
+        "prompt": " Summarize the following sentence in three words.\n\nShe was determined to reach her goals despite the odds. ",
+        "max_tokens": 7
+    },
+    {
+        "prompt": " How many sides does an octagon have? ",
+        "max_tokens": 10
+    },
+    {
+        "prompt": " Generate a sentence to explain what the product does.\n\nSmart Wifi Switch ",
+        "max_tokens": 41
+    },
+    {
+        "prompt": " Convert the list of numbers to Fahrenheit.\n\n[-10, 0, 10, 20] ",
+        "max_tokens": 44
+    },
+    {
+        "prompt": " Change the text style.\n\nThis is an example of bold text. ",
+        "max_tokens": 26
+    },
+    {
+        "prompt": " Rewrite the sentence by changing the verb into its past tense\n\nHe takes the bus to work everyday. ",
+        "max_tokens": 27
+    },
+    {
+        "prompt": " For a given photo, list a celebrity that it resembles.\n\nhttps://images.unsplash.com/photo-1511918984145-48de785d4c4d ",
+        "max_tokens": 21
+    },
+    {
+        "prompt": " Edit the following sentence to make it more concise: \"She was extremely skeptical and was not willing to try it out\" ",
+        "max_tokens": 33
+    },
+    {
+        "prompt": " Edit the following sentence to make it more concise:\n\nAt the beginning of this course there will be an introduction to the relevant curriculum and the materials that will be used during the course. ",
+        "max_tokens": 38
+    },
+    {
+        "prompt": " Classify the following celebrity as either \"actor\" or \"musician\":\n\nTom Cruise ",
+        "max_tokens": 4
+    },
+{
+        "prompt": " Add two comma-separated adjectives that describe a sunset.\n\nThe sky was painted in tones of _______ ___. ",
+        "max_tokens": 30
+    },
+    {
+        "prompt": " List five countries in Europe. ",
+        "max_tokens": 33
+    },
+    {
+        "prompt": " Create a new sentence using the transition word \"otherwise\". ",
+        "max_tokens": 34
+    },
+    {
+        "prompt": " Edit this sentence to make it more concise: This person was somebody who was very kind to me. ",
+        "max_tokens": 26
+    }
+]

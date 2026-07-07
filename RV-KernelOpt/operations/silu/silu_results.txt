@@ -1,0 +1,184 @@
+========================================
+算子: silu
+测试时间: 2026-01-06 18:37:03
+========================================
+
+----------------------------------------
+可执行文件: silu_gcc
+编译器: gcc
+----------------------------------------
+silu(scalar) average: 1.846596 ms/call (total 923.30 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: silu_gcco2
+编译器: gcco2
+----------------------------------------
+silu(scalar) average: 1.336054 ms/call (total 668.03 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: silu_gcco3
+编译器: gcco3
+----------------------------------------
+silu(scalar) average: 1.345064 ms/call (total 672.53 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: silu-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== SiLU RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.034357 ms/call
+  Size 8192:     0.069661 ms/call
+  Size 16384:     0.135969 ms/call
+  Size 32768:     0.271491 ms/call
+  Size 65536:     0.573622 ms/call
+  Average:    0.217020 ms/call (total 108.51 ms, 500 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.027047 ms/call
+  Size 8192:     0.053291 ms/call
+  Size 16384:     0.106790 ms/call
+  Size 32768:     0.213278 ms/call
+  Size 65536:     0.426955 ms/call
+  Average:    0.165472 ms/call (total 82.74 ms, 500 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.024882 ms/call
+  Size 8192:     0.049393 ms/call
+  Size 16384:     0.099262 ms/call
+  Size 32768:     0.199317 ms/call
+  Size 65536:     0.398868 ms/call
+  Average:    0.154345 ms/call (total 77.17 ms, 500 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.032374 ms/call
+  Size 8192:     0.066080 ms/call
+  Size 16384:     0.130193 ms/call
+  Size 32768:     0.260864 ms/call
+  Size 65536:     0.521445 ms/call
+  Average:    0.202191 ms/call (total 101.10 ms, 500 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 100 iterations per size
+
+
+----------------------------------------
+可执行文件: silu_clango2
+编译器: clango2
+----------------------------------------
+silu(scalar) average: 0.274637 ms/call (total 137.32 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: silu_clango3
+编译器: clango3
+----------------------------------------
+silu(scalar) average: 0.274661 ms/call (total 137.33 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: silu-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== SiLU RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.041474 ms/call
+  Size 8192:     0.082025 ms/call
+  Size 16384:     0.164258 ms/call
+  Size 32768:     0.318519 ms/call
+  Size 65536:     0.658239 ms/call
+  Average:    0.252903 ms/call (total 126.45 ms, 500 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.030545 ms/call
+  Size 8192:     0.060372 ms/call
+  Size 16384:     0.122743 ms/call
+  Size 32768:     0.246270 ms/call
+  Size 65536:     0.486164 ms/call
+  Average:    0.189219 ms/call (total 94.61 ms, 500 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.027493 ms/call
+  Size 8192:     0.055984 ms/call
+  Size 16384:     0.115750 ms/call
+  Size 32768:     0.232061 ms/call
+  Size 65536:     0.462820 ms/call
+  Average:    0.178822 ms/call (total 89.41 ms, 500 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.032641 ms/call
+  Size 8192:     0.066193 ms/call
+  Size 16384:     0.134237 ms/call
+  Size 32768:     0.267450 ms/call
+  Size 65536:     0.543985 ms/call
+  Average:    0.208901 ms/call (total 104.45 ms, 500 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 100 iterations per size
+
+
+----------------------------------------
+可执行文件: silu-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== SiLU RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.261847 ms/call
+  Size 8192:     0.520513 ms/call
+  Size 16384:     1.039735 ms/call
+  Size 32768:     2.077770 ms/call
+  Size 65536:     4.169884 ms/call
+  Average:    1.613950 ms/call (total 806.97 ms, 500 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.171112 ms/call
+  Size 8192:     0.344296 ms/call
+  Size 16384:     0.685458 ms/call
+  Size 32768:     1.371244 ms/call
+  Size 65536:     2.744381 ms/call
+  Average:    1.063298 ms/call (total 531.65 ms, 500 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.126909 ms/call
+  Size 8192:     0.256593 ms/call
+  Size 16384:     0.511564 ms/call
+  Size 32768:     1.023446 ms/call
+  Size 65536:     2.046331 ms/call
+  Average:    0.792969 ms/call (total 396.48 ms, 500 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.109804 ms/call
+  Size 8192:     0.224398 ms/call
+  Size 16384:     0.446524 ms/call
+  Size 32768:     0.892687 ms/call
+  Size 65536:     1.788575 ms/call
+  Average:    0.692397 ms/call (total 346.20 ms, 500 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 100 iterations per size
+
+

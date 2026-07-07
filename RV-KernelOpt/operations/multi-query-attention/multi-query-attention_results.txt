@@ -1,0 +1,152 @@
+========================================
+算子: multi-query-attention
+测试时间: 2026-01-06 18:16:34
+========================================
+
+----------------------------------------
+可执行文件: multi-query-attention_gcc
+编译器: gcc
+----------------------------------------
+Test Results:
+  Total configurations tested: 8
+  Average execution time (all configs): 3403.9460 ms
+
+
+----------------------------------------
+可执行文件: multi-query-attention_gcco2
+编译器: gcco2
+----------------------------------------
+Test Results:
+  Total configurations tested: 8
+  Average execution time (all configs): 353.2771 ms
+
+
+----------------------------------------
+可执行文件: multi-query-attention_gcco3
+编译器: gcco3
+----------------------------------------
+Test Results:
+  Total configurations tested: 8
+  Average execution time (all configs): 349.5087 ms
+
+
+----------------------------------------
+可执行文件: multi-query-attention-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== Multi-Query Attention (MQA) - All LMUL Variants ==========
+
+Configuration 1: batch=1, seq_len=8, Q_heads=4, head_dim=64 (hidden=256)
+======================================================================
+Configuration 2: batch=4, seq_len=16, Q_heads=8, head_dim=64 (hidden=512)
+======================================================================
+Configuration 3: batch=8, seq_len=32, Q_heads=16, head_dim=64 (hidden=1024)
+======================================================================
+Configuration 4: batch=16, seq_len=16, Q_heads=8, head_dim=128 (hidden=1024)
+======================================================================
+Configuration 5: batch=1, seq_len=32, Q_heads=16, head_dim=128 (hidden=2048)
+======================================================================
+Configuration 6: batch=4, seq_len=64, Q_heads=32, head_dim=64 (hidden=2048)
+======================================================================
+Configuration 7: batch=8, seq_len=32, Q_heads=32, head_dim=128 (hidden=4096)
+======================================================================
+Configuration 8: batch=16, seq_len=64, Q_heads=64, head_dim=64 (hidden=4096)
+======================================================================
+
+========== Execution Time Summary ==========
+Average time for each LMUL across all 8 test cases:
+
+LMUL=1: 128.1396 ms
+LMUL=2: 105.0216 ms
+LMUL=4: 98.0997 ms
+LMUL=8: 101.2206 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: multi-query-attention_clango2
+编译器: clango2
+----------------------------------------
+Test Results:
+  Total configurations tested: 8
+  Average execution time (all configs): 254.0427 ms
+
+
+----------------------------------------
+可执行文件: multi-query-attention_clango3
+编译器: clango3
+----------------------------------------
+Test Results:
+  Total configurations tested: 8
+  Average execution time (all configs): 263.5317 ms
+
+
+----------------------------------------
+可执行文件: multi-query-attention-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== Multi-Query Attention (MQA) - All LMUL Variants ==========
+
+Configuration 1: batch=1, seq_len=8, Q_heads=4, head_dim=64 (hidden=256)
+======================================================================
+Configuration 2: batch=4, seq_len=16, Q_heads=8, head_dim=64 (hidden=512)
+======================================================================
+Configuration 3: batch=8, seq_len=32, Q_heads=16, head_dim=64 (hidden=1024)
+======================================================================
+Configuration 4: batch=16, seq_len=16, Q_heads=8, head_dim=128 (hidden=1024)
+======================================================================
+Configuration 5: batch=1, seq_len=32, Q_heads=16, head_dim=128 (hidden=2048)
+======================================================================
+Configuration 6: batch=4, seq_len=64, Q_heads=32, head_dim=64 (hidden=2048)
+======================================================================
+Configuration 7: batch=8, seq_len=32, Q_heads=32, head_dim=128 (hidden=4096)
+======================================================================
+Configuration 8: batch=16, seq_len=64, Q_heads=64, head_dim=64 (hidden=4096)
+======================================================================
+
+========== Execution Time Summary ==========
+Average time for each LMUL across all 8 test cases:
+
+LMUL=1: 126.4033 ms
+LMUL=2: 103.7031 ms
+LMUL=4: 95.0241 ms
+LMUL=8: 98.7661 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: multi-query-attention-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== Multi-Query Attention (MQA) - All LMUL Variants ==========
+
+Configuration 1: batch=1, seq_len=8, Q_heads=4, head_dim=64 (hidden=256)
+======================================================================
+Configuration 2: batch=4, seq_len=16, Q_heads=8, head_dim=64 (hidden=512)
+======================================================================
+Configuration 3: batch=8, seq_len=32, Q_heads=16, head_dim=64 (hidden=1024)
+======================================================================
+Configuration 4: batch=16, seq_len=16, Q_heads=8, head_dim=128 (hidden=1024)
+======================================================================
+Configuration 5: batch=1, seq_len=32, Q_heads=16, head_dim=128 (hidden=2048)
+======================================================================
+Configuration 6: batch=4, seq_len=64, Q_heads=32, head_dim=64 (hidden=2048)
+======================================================================
+Configuration 7: batch=8, seq_len=32, Q_heads=32, head_dim=128 (hidden=4096)
+======================================================================
+Configuration 8: batch=16, seq_len=64, Q_heads=64, head_dim=64 (hidden=4096)
+======================================================================
+
+========== Execution Time Summary ==========
+Average time for each LMUL across all 8 test cases:
+
+LMUL=1: 939.0089 ms
+LMUL=2: 590.9312 ms
+LMUL=4: 405.2532 ms
+LMUL=8: 338.6772 ms
+
+========== Test Complete ==========
+
+

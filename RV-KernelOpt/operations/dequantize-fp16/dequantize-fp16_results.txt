@@ -1,0 +1,214 @@
+========================================
+算子: dequantize-fp16
+测试时间: 2026-01-06 17:57:57
+========================================
+
+----------------------------------------
+可执行文件: float16Tofloat32_gcc
+编译器: gcc
+----------------------------------------
+========== Float16 to Float32 - Scalar Implementation Test ==========
+
+Test Results:
+  Total test sizes: 5
+  Average execution time (all sizes): 1.770246 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: float16Tofloat32_gcco2
+编译器: gcco2
+----------------------------------------
+========== Float16 to Float32 - Scalar Implementation Test ==========
+
+Test Results:
+  Total test sizes: 5
+  Average execution time (all sizes): 0.201765 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: float16Tofloat32_gcco3
+编译器: gcco3
+----------------------------------------
+========== Float16 to Float32 - Scalar Implementation Test ==========
+
+Test Results:
+  Total test sizes: 5
+  Average execution time (all sizes): 0.201690 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: float16Tofloat32-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== Float16 to Float32 RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.001952 ms/call
+  Size 8192:     0.003945 ms/call
+  Size 16384:     0.007934 ms/call
+  Size 32768:     0.029948 ms/call
+  Size 65536:     0.057333 ms/call
+  Average:    0.020222 ms/call (total 10.11 ms, 500 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.001232 ms/call
+  Size 8192:     0.002480 ms/call
+  Size 16384:     0.005223 ms/call
+  Size 32768:     0.025334 ms/call
+  Size 65536:     0.056589 ms/call
+  Average:    0.018172 ms/call (total 9.09 ms, 500 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.001168 ms/call
+  Size 8192:     0.002314 ms/call
+  Size 16384:     0.004881 ms/call
+  Size 32768:     0.024755 ms/call
+  Size 65536:     0.055946 ms/call
+  Average:    0.017813 ms/call (total 8.91 ms, 500 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.001168 ms/call
+  Size 8192:     0.002321 ms/call
+  Size 16384:     0.004848 ms/call
+  Size 32768:     0.024917 ms/call
+  Size 65536:     0.056476 ms/call
+  Average:    0.017946 ms/call (total 8.97 ms, 500 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 100 iterations per size
+
+
+----------------------------------------
+可执行文件: float16Tofloat32_clango2
+编译器: clango2
+----------------------------------------
+========== Float16 to Float32 - Scalar Implementation Test ==========
+
+Test Results:
+  Total test sizes: 5
+  Average execution time (all sizes): 0.000002 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: float16Tofloat32_clango3
+编译器: clango3
+----------------------------------------
+========== Float16 to Float32 - Scalar Implementation Test ==========
+
+Test Results:
+  Total test sizes: 5
+  Average execution time (all sizes): 0.000002 ms
+
+========== Test Complete ==========
+
+
+----------------------------------------
+可执行文件: float16Tofloat32-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== Float16 to Float32 RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.002181 ms/call
+  Size 8192:     0.004270 ms/call
+  Size 16384:     0.009079 ms/call
+  Size 32768:     0.029663 ms/call
+  Size 65536:     0.059573 ms/call
+  Average:    0.020953 ms/call (total 10.48 ms, 500 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.001441 ms/call
+  Size 8192:     0.002911 ms/call
+  Size 16384:     0.006117 ms/call
+  Size 32768:     0.027957 ms/call
+  Size 65536:     0.057501 ms/call
+  Average:    0.019185 ms/call (total 9.59 ms, 500 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.001200 ms/call
+  Size 8192:     0.002377 ms/call
+  Size 16384:     0.004987 ms/call
+  Size 32768:     0.025724 ms/call
+  Size 65536:     0.058000 ms/call
+  Average:    0.018458 ms/call (total 9.23 ms, 500 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.001366 ms/call
+  Size 8192:     0.002715 ms/call
+  Size 16384:     0.005646 ms/call
+  Size 32768:     0.025200 ms/call
+  Size 65536:     0.057866 ms/call
+  Average:    0.018559 ms/call (total 9.28 ms, 500 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 100 iterations per size
+
+
+----------------------------------------
+可执行文件: float16Tofloat32-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== Float16 to Float32 RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.020087 ms/call
+  Size 8192:     0.039719 ms/call
+  Size 16384:     0.079643 ms/call
+  Size 32768:     0.165227 ms/call
+  Size 65536:     0.334954 ms/call
+  Average:    0.127926 ms/call (total 63.96 ms, 500 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.012513 ms/call
+  Size 8192:     0.024057 ms/call
+  Size 16384:     0.048709 ms/call
+  Size 32768:     0.099339 ms/call
+  Size 65536:     0.199180 ms/call
+  Average:    0.076760 ms/call (total 38.38 ms, 500 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.008764 ms/call
+  Size 8192:     0.017637 ms/call
+  Size 16384:     0.035956 ms/call
+  Size 32768:     0.073550 ms/call
+  Size 65536:     0.146829 ms/call
+  Average:    0.056547 ms/call (total 28.27 ms, 500 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.008929 ms/call
+  Size 8192:     0.018425 ms/call
+  Size 16384:     0.036575 ms/call
+  Size 32768:     0.074444 ms/call
+  Size 65536:     0.148760 ms/call
+  Average:    0.057427 ms/call (total 28.71 ms, 500 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 100 iterations per size
+
+

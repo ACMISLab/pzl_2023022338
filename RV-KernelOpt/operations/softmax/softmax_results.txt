@@ -1,0 +1,184 @@
+========================================
+算子: softmax
+测试时间: 2026-01-06 18:37:08
+========================================
+
+----------------------------------------
+可执行文件: softmax_gcc
+编译器: gcc
+----------------------------------------
+softmax_fp32(scalar) average: 2.616719 ms/call (total 13083.60 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: softmax_gcco2
+编译器: gcco2
+----------------------------------------
+softmax_fp32(scalar) average: 1.224826 ms/call (total 6124.13 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: softmax_gcco3
+编译器: gcco3
+----------------------------------------
+softmax_fp32(scalar) average: 1.226237 ms/call (total 6131.18 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: softmax-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== Softmax RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.040600 ms/call
+  Size 8192:     0.084205 ms/call
+  Size 16384:     0.163257 ms/call
+  Size 32768:     0.328196 ms/call
+  Size 65536:     0.704704 ms/call
+  Average:    0.264192 ms/call (total 1320.96 ms, 5000 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.030604 ms/call
+  Size 8192:     0.063446 ms/call
+  Size 16384:     0.126509 ms/call
+  Size 32768:     0.251781 ms/call
+  Size 65536:     0.515085 ms/call
+  Average:    0.197485 ms/call (total 987.43 ms, 5000 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.028060 ms/call
+  Size 8192:     0.058350 ms/call
+  Size 16384:     0.118133 ms/call
+  Size 32768:     0.235914 ms/call
+  Size 65536:     0.487644 ms/call
+  Average:    0.185620 ms/call (total 928.10 ms, 5000 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.037369 ms/call
+  Size 8192:     0.075830 ms/call
+  Size 16384:     0.150218 ms/call
+  Size 32768:     0.300614 ms/call
+  Size 65536:     0.622002 ms/call
+  Average:    0.237207 ms/call (total 1186.03 ms, 5000 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 1000 iterations per size
+
+
+----------------------------------------
+可执行文件: softmax_clango2
+编译器: clango2
+----------------------------------------
+softmax_fp32(scalar) average: 1.224867 ms/call (total 6124.33 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: softmax_clango3
+编译器: clango3
+----------------------------------------
+softmax_fp32(scalar) average: 1.223074 ms/call (total 6115.37 ms, 5000 calls)
+
+
+----------------------------------------
+可执行文件: softmax-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== Softmax RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.050003 ms/call
+  Size 8192:     0.103355 ms/call
+  Size 16384:     0.200836 ms/call
+  Size 32768:     0.418639 ms/call
+  Size 65536:     0.833988 ms/call
+  Average:    0.321364 ms/call (total 1606.82 ms, 5000 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.032391 ms/call
+  Size 8192:     0.066579 ms/call
+  Size 16384:     0.135359 ms/call
+  Size 32768:     0.267192 ms/call
+  Size 65536:     0.538713 ms/call
+  Average:    0.208047 ms/call (total 1040.23 ms, 5000 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.029209 ms/call
+  Size 8192:     0.060493 ms/call
+  Size 16384:     0.125102 ms/call
+  Size 32768:     0.249402 ms/call
+  Size 65536:     0.509040 ms/call
+  Average:    0.194649 ms/call (total 973.25 ms, 5000 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.029810 ms/call
+  Size 8192:     0.061658 ms/call
+  Size 16384:     0.125465 ms/call
+  Size 32768:     0.250334 ms/call
+  Size 65536:     0.515035 ms/call
+  Average:    0.196460 ms/call (total 982.30 ms, 5000 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 1000 iterations per size
+
+
+----------------------------------------
+可执行文件: softmax-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== Softmax RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.367751 ms/call
+  Size 8192:     0.741566 ms/call
+  Size 16384:     1.471052 ms/call
+  Size 32768:     2.944687 ms/call
+  Size 65536:     5.909942 ms/call
+  Average:    2.287000 ms/call (total 11435.00 ms, 5000 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.256113 ms/call
+  Size 8192:     0.511763 ms/call
+  Size 16384:     1.020741 ms/call
+  Size 32768:     2.043101 ms/call
+  Size 65536:     4.108516 ms/call
+  Average:    1.588047 ms/call (total 7940.23 ms, 5000 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.201334 ms/call
+  Size 8192:     0.400413 ms/call
+  Size 16384:     0.800593 ms/call
+  Size 32768:     1.602053 ms/call
+  Size 65536:     3.230410 ms/call
+  Average:    1.246960 ms/call (total 6234.80 ms, 5000 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.179741 ms/call
+  Size 8192:     0.357467 ms/call
+  Size 16384:     0.712177 ms/call
+  Size 32768:     1.423595 ms/call
+  Size 65536:     2.866360 ms/call
+  Average:    1.107868 ms/call (total 5539.34 ms, 5000 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 1000 iterations per size
+
+

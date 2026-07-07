@@ -1,0 +1,184 @@
+========================================
+算子: quantize-int8
+测试时间: 2026-01-06 18:27:25
+========================================
+
+----------------------------------------
+可执行文件: quantize-int8_gcc
+编译器: gcc
+----------------------------------------
+quantize(scalar) average: 2.942685 ms/call (total 1471.34 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: quantize-int8_gcco2
+编译器: gcco2
+----------------------------------------
+quantize(scalar) average: 1.485362 ms/call (total 742.68 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: quantize-int8_gcco3
+编译器: gcco3
+----------------------------------------
+quantize(scalar) average: 1.487239 ms/call (total 743.62 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: quantize-int8-rvv_gcco3-rvv
+编译器: gcco3-rvv
+----------------------------------------
+========== INT8 Quantization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.028578 ms/call
+  Size 8192:     0.057398 ms/call
+  Size 16384:     0.117256 ms/call
+  Size 32768:     0.251344 ms/call
+  Size 65536:     0.509505 ms/call
+  Average:    0.192816 ms/call (total 96.41 ms, 500 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.026414 ms/call
+  Size 8192:     0.055466 ms/call
+  Size 16384:     0.110370 ms/call
+  Size 32768:     0.234221 ms/call
+  Size 65536:     0.510716 ms/call
+  Average:    0.187438 ms/call (total 93.72 ms, 500 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.040705 ms/call
+  Size 8192:     0.083423 ms/call
+  Size 16384:     0.166025 ms/call
+  Size 32768:     0.339633 ms/call
+  Size 65536:     0.706393 ms/call
+  Average:    0.267236 ms/call (total 133.62 ms, 500 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.090534 ms/call
+  Size 8192:     0.183071 ms/call
+  Size 16384:     0.367404 ms/call
+  Size 32768:     0.735748 ms/call
+  Size 65536:     1.473640 ms/call
+  Average:    0.570079 ms/call (total 285.04 ms, 500 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 100 iterations per size
+
+
+----------------------------------------
+可执行文件: quantize-int8_clango2
+编译器: clango2
+----------------------------------------
+quantize(scalar) average: 0.000001 ms/call (total 0.00 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: quantize-int8_clango3
+编译器: clango3
+----------------------------------------
+quantize(scalar) average: 0.000000 ms/call (total 0.00 ms, 500 calls)
+
+
+----------------------------------------
+可执行文件: quantize-int8-rvv_clango3-rvv
+编译器: clango3-rvv
+----------------------------------------
+========== INT8 Quantization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.025972 ms/call
+  Size 8192:     0.050782 ms/call
+  Size 16384:     0.102198 ms/call
+  Size 32768:     0.212671 ms/call
+  Size 65536:     0.437367 ms/call
+  Average:    0.165798 ms/call (total 82.90 ms, 500 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.024972 ms/call
+  Size 8192:     0.051051 ms/call
+  Size 16384:     0.102655 ms/call
+  Size 32768:     0.218755 ms/call
+  Size 65536:     0.487651 ms/call
+  Average:    0.177017 ms/call (total 88.51 ms, 500 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.041013 ms/call
+  Size 8192:     0.084458 ms/call
+  Size 16384:     0.167139 ms/call
+  Size 32768:     0.336008 ms/call
+  Size 65536:     0.678134 ms/call
+  Average:    0.261350 ms/call (total 130.68 ms, 500 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.101062 ms/call
+  Size 8192:     0.204596 ms/call
+  Size 16384:     0.409493 ms/call
+  Size 32768:     0.820614 ms/call
+  Size 65536:     1.649222 ms/call
+  Average:    0.636997 ms/call (total 318.50 ms, 500 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 100 iterations per size
+
+
+----------------------------------------
+可执行文件: quantize-int8-rvv_clang-rvv
+编译器: clang-rvv
+----------------------------------------
+========== INT8 Quantization RVV Implementation Test ==========
+
+[LMUL=1 Implementation]
+----------------------------------------
+  Size 4096:     0.219571 ms/call
+  Size 8192:     0.439095 ms/call
+  Size 16384:     0.878473 ms/call
+  Size 32768:     1.757583 ms/call
+  Size 65536:     3.520966 ms/call
+  Average:    1.363138 ms/call (total 681.57 ms, 500 calls)
+
+[LMUL=2 Implementation]
+----------------------------------------
+  Size 4096:     0.158509 ms/call
+  Size 8192:     0.319128 ms/call
+  Size 16384:     0.635513 ms/call
+  Size 32768:     1.272846 ms/call
+  Size 65536:     2.547294 ms/call
+  Average:    0.986658 ms/call (total 493.33 ms, 500 calls)
+
+[LMUL=4 Implementation]
+----------------------------------------
+  Size 4096:     0.170183 ms/call
+  Size 8192:     0.345564 ms/call
+  Size 16384:     0.689211 ms/call
+  Size 32768:     1.377481 ms/call
+  Size 65536:     2.761864 ms/call
+  Average:    1.068861 ms/call (total 534.43 ms, 500 calls)
+
+[LMUL=8 Implementation]
+----------------------------------------
+  Size 4096:     0.274196 ms/call
+  Size 8192:     0.552016 ms/call
+  Size 16384:     1.104011 ms/call
+  Size 32768:     2.206900 ms/call
+  Size 65536:     4.418992 ms/call
+  Average:    1.711223 ms/call (total 855.61 ms, 500 calls)
+
+========== Test Summary ==========
+✓ Tested all 4 LMUL variants (1, 2, 4, 8)
+✓ Tested 5 different input sizes
+✓ 100 iterations per size
+
+
